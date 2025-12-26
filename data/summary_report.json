@@ -1,0 +1,37 @@
+{
+  "total_revenue": 9757928.52,
+  "total_orders": 6700,
+  "total_quantity": 13446,
+  "average_order_value": 1450.3460939357906,
+  "date_range": {
+    "start": "2025-09-27",
+    "end": "2025-12-25",
+    "days": 90
+  },
+  "top_products": {
+    "Headphones": 2043477.83,
+    "Laptop": 1977969.88,
+    "Mouse": 1941764.05,
+    "Monitor": 1934604.08,
+    "Keyboard": 1860112.68
+  },
+  "top_categories": {
+    "Accessories": 4880880.77,
+    "Electronics": 4877047.75
+  },
+  "top_regions": {
+    "West": 2498048.95,
+    "East": 2477667.5,
+    "South": 2467097.41,
+    "North": 2315114.66
+  },
+  "revenue_by_weekday": {
+    "Friday": 1402064.92,
+    "Monday": 1412449.31,
+    "Saturday": 1368257.17,
+    "Sunday": 1444581.85,
+    "Thursday": 1408850.84,
+    "Tuesday": 1347291.18,
+    "Wednesday": 1374433.25
+  }
+}

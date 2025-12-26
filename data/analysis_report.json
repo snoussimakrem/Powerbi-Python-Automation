@@ -1,0 +1,62 @@
+{
+  "order_id": {
+    "dtype": "object",
+    "unique_count": 6700,
+    "missing_count": 0,
+    "missing_percentage": 0.0
+  },
+  "date": {
+    "dtype": "datetime64[ns]",
+    "unique_count": 90,
+    "missing_count": 0,
+    "missing_percentage": 0.0
+  },
+  "product": {
+    "dtype": "object",
+    "unique_count": 5,
+    "missing_count": 0,
+    "missing_percentage": 0.0
+  },
+  "category": {
+    "dtype": "object",
+    "unique_count": 2,
+    "missing_count": 0,
+    "missing_percentage": 0.0
+  },
+  "region": {
+    "dtype": "object",
+    "unique_count": 4,
+    "missing_count": 0,
+    "missing_percentage": 0.0
+  },
+  "quantity": {
+    "dtype": "int64",
+    "unique_count": 3,
+    "missing_count": 0,
+    "missing_percentage": 0.0
+  },
+  "price": {
+    "dtype": "float64",
+    "unique_count": 6588,
+    "missing_count": 0,
+    "missing_percentage": 0.0
+  },
+  "discount": {
+    "dtype": "float64",
+    "unique_count": 22,
+    "missing_count": 0,
+    "missing_percentage": 0.0
+  },
+  "revenue": {
+    "dtype": "float64",
+    "unique_count": 6650,
+    "missing_count": 0,
+    "missing_percentage": 0.0
+  },
+  "weekday": {
+    "dtype": "object",
+    "unique_count": 7,
+    "missing_count": 0,
+    "missing_percentage": 0.0
+  }
+}

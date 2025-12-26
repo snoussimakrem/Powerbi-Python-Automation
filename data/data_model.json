@@ -1,0 +1,33 @@
+{
+  "tables": [
+    {
+      "name": "dim_date",
+      "primary_key": "date_key"
+    },
+    {
+      "name": "dim_product",
+      "primary_key": "product_id"
+    },
+    {
+      "name": "dim_region",
+      "primary_key": "region_id"
+    },
+    {
+      "name": "fact_sales",
+      "foreign_keys": [
+        {
+          "column": "date_key",
+          "references": "dim_date.date_key"
+        },
+        {
+          "column": "product_id",
+          "references": "dim_product.product_id"
+        },
+        {
+          "column": "region_id",
+          "references": "dim_region.region_id"
+        }
+      ]
+    }
+  ]
+}

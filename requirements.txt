@@ -1,0 +1,17 @@
+# Core packages
+pandas==2.0.3
+numpy==1.24.3
+
+# Visualization
+matplotlib==3.7.2
+seaborn==0.12.2
+plotly==5.17.0
+
+# Utilities
+openpyxl==3.1.2
+python-dotenv==1.0.0
+schedule==1.2.0
+
+# Database (optional)
+sqlalchemy==2.0.19
+psycopg2-binary==2.9.7
